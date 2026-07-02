@@ -1,0 +1,50 @@
+[
+  {
+    "name": "TrashTV.news",
+    "type": "homepage",
+    "url": "https://trashtv.news",
+    "description": "German Reality-TV companion site with news, calendar, profiles, rankings, games and memes."
+  },
+  {
+    "name": "Trash-TV Calendar",
+    "type": "calendar",
+    "url": "https://trashtv.news/kalender",
+    "description": "Public calendar surface for German Reality-TV schedules and planning."
+  },
+  {
+    "name": "Trashquiz",
+    "type": "game",
+    "url": "https://trashtv.news/games/quiz",
+    "description": "Interactive German Reality-TV quiz format."
+  },
+  {
+    "name": "Games Hub",
+    "type": "game_hub",
+    "url": "https://trashtv.news/games",
+    "description": "Hub for TrashTV.news interactive formats."
+  },
+  {
+    "name": "Meme Studio",
+    "type": "tool",
+    "url": "https://trashtv.news/memes",
+    "description": "Public meme and reaction format surface for TrashTV.news."
+  },
+  {
+    "name": "RSS Feed",
+    "type": "feed",
+    "url": "https://trashtv.news/rss.xml",
+    "description": "RSS feed for current TrashTV.news articles."
+  },
+  {
+    "name": "News Sitemap",
+    "type": "sitemap",
+    "url": "https://trashtv.news/sitemaps/news.xml",
+    "description": "Google News-compatible sitemap for recent public articles."
+  },
+  {
+    "name": "News Sitemap Alias",
+    "type": "sitemap",
+    "url": "https://trashtv.news/sitemap-news.xml",
+    "description": "Compatibility alias for the News sitemap."
+  }
+]

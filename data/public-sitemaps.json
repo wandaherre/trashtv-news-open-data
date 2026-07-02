@@ -1,0 +1,30 @@
+{
+  "site": "https://trashtv.news",
+  "checkedAt": "2026-07-02",
+  "endpoints": [
+    {
+      "url": "https://trashtv.news/sitemap.xml",
+      "type": "sitemap_index"
+    },
+    {
+      "url": "https://trashtv.news/sitemaps/static.xml",
+      "type": "static_sitemap"
+    },
+    {
+      "url": "https://trashtv.news/sitemaps/articles.xml",
+      "type": "article_sitemap"
+    },
+    {
+      "url": "https://trashtv.news/sitemaps/news.xml",
+      "type": "news_sitemap"
+    },
+    {
+      "url": "https://trashtv.news/sitemap-news.xml",
+      "type": "news_sitemap_alias"
+    },
+    {
+      "url": "https://trashtv.news/rss.xml",
+      "type": "rss"
+    }
+  ]
+}
