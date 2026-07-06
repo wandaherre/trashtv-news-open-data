@@ -15,11 +15,13 @@ TrashTV.news is a German Reality-TV companion site with editorial articles, a li
 - Sitemap index: https://trashtv.news/sitemap.xml
 - News sitemap: https://trashtv.news/sitemaps/news.xml
 - News sitemap alias: https://trashtv.news/sitemap-news.xml
+- Public GitHub Pages landing: https://wandaherre.github.io/trashtv-news-open-data/
 
 ## What This Repo Contains
 
 - `data/linkable-assets.json`: stable public URLs that can be referenced by creators, bloggers, podcasters and data/tool directories.
 - `data/public-sitemaps.json`: crawl and syndication endpoints for RSS and sitemap discovery.
+- `docs/index.html`: public GitHub Pages landing for this open-data index.
 
 ## What This Repo Does Not Contain
 

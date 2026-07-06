@@ -46,5 +46,11 @@
     "type": "sitemap",
     "url": "https://trashtv.news/sitemap-news.xml",
     "description": "Compatibility alias for the News sitemap."
+  },
+  {
+    "name": "Open Data Landing",
+    "type": "open_data",
+    "url": "https://wandaherre.github.io/trashtv-news-open-data/",
+    "description": "Public GitHub Pages landing page for TrashTV.news linkable assets."
   }
 ]

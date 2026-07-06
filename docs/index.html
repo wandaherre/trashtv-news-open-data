@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TrashTV.news Open Data & Linkable Assets</title>
+    <meta name="description" content="Public index of TrashTV.news linkable assets, RSS feeds, sitemaps, games, calendar and cast surfaces.">
+    <link rel="canonical" href="https://wandaherre.github.io/trashtv-news-open-data/">
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #050505;
+        --text: #f7f7f7;
+        --muted: #b4b4b4;
+        --pink: #ff2d87;
+        --cyan: #39f5ff;
+        --yellow: #ffe600;
+        --line: rgba(255, 255, 255, 0.16);
+      }
+      body {
+        margin: 0;
+        background: radial-gradient(circle at top left, rgba(255, 45, 135, 0.18), transparent 38%),
+          radial-gradient(circle at top right, rgba(57, 245, 255, 0.14), transparent 35%),
+          var(--bg);
+        color: var(--text);
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.55;
+      }
+      main {
+        width: min(960px, calc(100% - 40px));
+        margin: 0 auto;
+        padding: 64px 0;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: clamp(36px, 8vw, 76px);
+        line-height: 0.95;
+        letter-spacing: 0;
+        text-transform: uppercase;
+      }
+      h2 {
+        margin: 42px 0 12px;
+        color: var(--yellow);
+        text-transform: uppercase;
+      }
+      p {
+        color: var(--muted);
+        max-width: 760px;
+      }
+      a {
+        color: var(--cyan);
+        text-decoration-thickness: 2px;
+      }
+      .tag {
+        display: inline-block;
+        margin-bottom: 18px;
+        color: var(--pink);
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 14px;
+        margin-top: 20px;
+      }
+      .card {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 18px;
+        background: rgba(255, 255, 255, 0.04);
+      }
+      .card strong {
+        display: block;
+        margin-bottom: 8px;
+      }
+      code {
+        color: var(--yellow);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <span class="tag">Open Data</span>
+      <h1>TrashTV.news Linkable Assets</h1>
+      <p>
+        This public repository indexes non-secret TrashTV.news assets for discovery,
+        citation and lightweight integration. TrashTV.news is a German reality-TV
+        companion site with news, calendar, cast profiles, games, rankings and memes.
+      </p>
+
+      <h2>Primary Assets</h2>
+      <div class="grid">
+        <a class="card" href="https://trashtv.news/"><strong>Homepage</strong>https://trashtv.news</a>
+        <a class="card" href="https://trashtv.news/games"><strong>Games</strong>Interactive Trash-TV games</a>
+        <a class="card" href="https://trashtv.news/games/quiz"><strong>Trashquiz</strong>German reality-TV quiz</a>
+        <a class="card" href="https://trashtv.news/kalender"><strong>Kalender</strong>Reality-TV schedule surface</a>
+        <a class="card" href="https://trashtv.news/kandidaten"><strong>Cast</strong>Candidate profile index</a>
+        <a class="card" href="https://trashtv.news/rss.xml"><strong>RSS</strong>Current article feed</a>
+      </div>
+
+      <h2>Machine-Readable Files</h2>
+      <p>
+        Public metadata lives in <code>data/linkable-assets.json</code> and
+        <code>data/public-sitemaps.json</code>. No private source code, user data,
+        secrets or scraped full-text archives are included.
+      </p>
+      <p>
+        Source repository:
+        <a href="https://github.com/wandaherre/trashtv-news-open-data">github.com/wandaherre/trashtv-news-open-data</a>
+      </p>
+    </main>
+  </body>
+</html>
